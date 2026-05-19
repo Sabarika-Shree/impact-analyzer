@@ -1,0 +1,39 @@
+version: '3'
+
+services:
+  neo4j:
+    image: neo4j:latest
+    container_name: neo4j
+    ports:
+      - "7474:7474"  # HTTP
+      - "7687:7687"  # Bolt
+    environment:
+      - NEO4J_AUTH=neo4j/Password
+      - NEO4J_apoc_export_file_enabled=true
+      - NEO4J_apoc_import_file_enabled=true
+      - NEO4J_apoc_import_file_use__neo4j__config=true
+      - NEO4J_PLUGINS=["apoc"]
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+      - neo4j_import:/import
+
+  app:
+    build: .
+    container_name: impact-analyzer
+    depends_on:
+      - neo4j
+    ports:
+      - "8501:8501"  # Streamlit port
+    environment:
+      - NEO4J_HOST=neo4j
+      - NEO4J_PORT=7687
+      - NEO4J_USER=neo4j
+      - NEO4J_PASSWORD=Password
+    volumes:
+      - ./:/app
+
+volumes:
+  neo4j_data:
+  neo4j_logs:
+  neo4j_import:

@@ -1,0 +1,11 @@
+__pycache__/
+*.pkl
+
+
+models/
+saved_models/
+*.pkl
+results/
+__pycache__/
+*.pyc
+.env

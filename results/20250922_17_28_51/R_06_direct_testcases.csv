@@ -1,0 +1,6 @@
+User Story ID,TestCaseID,Test Case Description
+1LM-Mod-7-US-1,1LM-Mod-7-US-1-TC-5,Verify that the application prevents submission of leave with invalid dates.
+1LM-Mod-7-US-1,1LM-Mod-7-US-1-TC-4,Verify that the application can be easily readable
+1LM-Mod-7-US-1,1LM-Mod-7-US-1-TC-3,Verify that the application prevents submission of leave with invalid dates.
+1LM-Mod-7-US-1,1LM-Mod-7-US-1-TC-2,Apply Verify that an employee can apply for sick leave.for Sick Leave
+1LM-Mod-7-US-1,1LM-Mod-7-US-1-TC-1,Verify that an employee can apply for vacation leave

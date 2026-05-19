@@ -1,0 +1,22 @@
+to start neo4j
+
+In command prompt
+C:\neo4j-community-5.18.1\bin>set JAVA_HOME=C:\jdk-24.0.2
+
+C:\neo4j-community-5.18.1\bin>set PATH=%JAVA_HOME%\bin;%PATH%
+
+C:\neo4j-community-5.18.1\bin>ne04j console
+
+
+creds:
+username: neo4j
+password: Password
+
+To launch rbt in streamlit
+>streamlit run rbt_rcrcrc_1.py
+
+
+Core:
+High priority testcases
+
+Chronic:

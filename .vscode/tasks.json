@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run KG Data Loader",
+			"type": "shell",
+			"command": "cd \"C:\\Users\\Impact_Analyzer_No_LLM\" && python -m streamlit run KG_HCM_docker_db.py",
+			"isBackground": true
+		},
+		{
+			"label": "Run KG Data Loader",
+			"type": "shell",
+			"command": "cd \"C:\\Users\\Impact_Analyzer_No_LLM\"; python -m streamlit run KG_HCM_docker_db.py",
+			"isBackground": true
+		}
+	]
+}

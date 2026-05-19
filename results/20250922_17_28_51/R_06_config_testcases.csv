@@ -1,0 +1,7 @@
+user_story_id,defect_id,TestCaseID,Test Case Description,similarity_score,matched_keyword
+us-mod0-axcbhy-5,obXLIs-Mod-1-US-1-TC-3-DC-6,obXLIs-Mod-1-US-1-TC-5,Email alert to the stakeholders,0.812307596206665,database connection
+us-mod0-axcbhy-5,obXLIs-Mod-1-US-1-TC-3-DC-7,obXLIs-Mod-1-US-1-TC-6,Check the home page if it is loading properly with all data,0.812307596206665,database connection
+us-mod0-axcbhy-5,obXLIs-Mod-1-US-1-TC-3-DC-8,obXLIs-Mod-1-US-1-TC-7,Check the account page if it is loading properly with all data,0.812307596206665,database connection
+us-mod0-axcbhy-5,obXLIs-Mod-1-US-1-TC-3-DC-9,obXLIs-Mod-1-US-1-TC-8,Check the product page if it is loading properly with all data,0.812307596206665,database connection
+us-mod0-axcbhy-5,obXLIs-Mod-1-US-1-TC-3-DC-10,obXLIs-Mod-1-US-1-TC-9,Contact us page to display the contact numbers.,0.812307596206665,database connection
+us-mod0-axcbhy-6,obXLIs-Mod-1-US-1-TC-3-DC-5,obXLIs-Mod-1-US-1-TC-4,Third party database,0.8419307470321655,API key

@@ -1,0 +1,18 @@
+User Story ID,Similar User Story ID,TestCaseID,Test Case Description
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-19,3XkW62-Mod-5-US-19-TC-7,This test case verifies that the system calculates the reimbursement amount accurately. It ensures that the user is reimbursed the correct amount for their expenses.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-19,3XkW62-Mod-5-US-19-TC-6,This test case verifies that the system displays appropriate error messages when required expense details are missing. It ensures that the user is informed of any errors and can take appropriate action.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-19,3XkW62-Mod-5-US-19-TC-5,This test case verifies that the system displays appropriate error messages when invalid login credentials are entered. It ensures that the user is informed of any errors and can take appropriate action.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-19,3XkW62-Mod-5-US-19-TC-4,This test case verifies that the user can track the status of their expense requests. It ensures that the user can easily see the progress of their requests and any updates to their status.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-19,3XkW62-Mod-5-US-19-TC-3,This test case verifies that the user can submit new expenses for reimbursement. It ensures that the submission process is easy to use and that the user can enter accurate information.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-19,3XkW62-Mod-5-US-19-TC-2,This test case verifies that the expense reports include details about expenses and reimbursement amounts. It ensures that the information displayed is accurate and up-to-date.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-19,3XkW62-Mod-5-US-19-TC-1,This test case verifies that the user can access their expense reports through a secure login. It ensures that the login process is secure and that the user's personal information is protected.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-10,This test case verifies that the expense reports submitted by team members comply with company policies.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-9,This test case verifies that the manager can view the approval history of expense reports submitted by team members.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-8,This test case verifies that the manager can provide a reason for rejecting an expense report submitted by a team member.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-7,This test case verifies that the manager can view the approval status of expense reports submitted by team members.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-6,This test case verifies that the manager can search for specific expense reports submitted by team members.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-5,This test case verifies that the manager can filter and view reports on expenses and reimbursement usage.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-4,This test case verifies that the manager can securely logout from the system after reviewing and approving expense reports.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-3,This test case verifies that the manager can review and approve expense reports submitted by team members.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-2,This test case verifies that the expense reports submitted by team members contain all necessary details about expenses and reimbursement amounts.
+3XkW62-Mod-5-US-21,3XkW62-Mod-5-US-20,3XkW62-Mod-5-US-20-TC-1,This test case verifies that the manager can securely login to the system to review and approve expense reports from their team members.

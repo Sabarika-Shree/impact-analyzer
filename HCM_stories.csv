@@ -1,0 +1,788 @@
+User Story ID,Description,Acceptance Criteria,Release,Feature,Summary
+vmOiEQ-Mod-1-US-1,"As an HR manager, I want to be able to view the employee's personal information, such as their name, contact details, and job title, so that I can keep track of their employment status.","- The employee's personal information should be displayed on their profile page.
+- The employee's job title and department should be clearly visible.
+- The employee's contact details, such as their phone number and email address, should be up-to-date and accurate.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-2,"As an HR manager, I want to be able to view the employee's work history, including their previous job titles and employment dates, so that I can assess their experience and qualifications.","- The employee's work history should be displayed on their profile page.
+- The employee's previous job titles and employment dates should be clearly visible.
+- The employee's work history should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-3,"As an HR manager, I want to be able to view the employee's performance reviews and ratings, so that I can assess their strengths and weaknesses.","- The employee's performance reviews and ratings should be displayed on their profile page.
+- The employee's performance should be rated on a scale of 1-5, with 5 being the highest rating.
+- The employee's performance reviews should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-4,"As an HR manager, I want to be able to view the employee's training and development history, so that I can assess their skills and qualifications.","- The employee's training and development history should be displayed on their profile page.
+- The employee's completed training courses and certifications should be clearly visible.
+- The employee's training and development history should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-5,"As an HR manager, I want to be able to view the employee's attendance and leave records, so that I can monitor their attendance and leave patterns.","- The employee's attendance and leave records should be displayed on their profile page.
+- The employee's attendance and leave records should be accurate and up-to-date.
+- The employee's attendance and leave records should be easily accessible and searchable.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-6,"As an HR manager, I want to be able to create and manage employee profiles, so that I can keep track of their employment status and details."," The HR manager should be able to create new employee profiles.
+- The HR manager should be able to edit and update existing employee profiles.
+- The employee profiles should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-7,"As an HR manager, I want to be able to manage employee benefits, such as health insurance and retirement plans, so that I can ensure that employees are receiving the appropriate benefits."," The HR manager should be able to view and manage employee benefits.
+- The HR manager should be able to add or remove employee benefits as needed.
+- The employee benefits should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-8,"As an HR manager, I want to be able to manage employee payroll, so that I can ensure that employees are paid accurately and on time."," The HR manager should be able to view and manage employee payroll.
+- The HR manager should be able to add or remove employee payroll information as needed.
+- The employee payroll information should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-9,"As an HR manager, I want to be able to manage employee performance evaluations, so that I can assess employee performance and provide feedback."," The HR manager should be able to create and manage employee performance evaluations.
+- The HR manager should be able to assign performance evaluation tasks to other managers or supervisors.
+- The employee performance evaluations should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-10,"As an HR manager, I want to be able to manage employee disciplinary actions, so that I can ensure that employees are following company policies and procedures."," The HR manager should be able to create and manage employee disciplinary actions.
+- The HR manager should be able to assign disciplinary actions to other managers or supervisors.
+- The employee disciplinary actions should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-11,"As an HR manager, I want to be able to manage employee promotions and transfers, so that I can ensure that employees are being promoted or transferred based on their qualifications and experience."," The HR manager should be able to create and manage employee promotions and transfers.
+- The HR manager should be able to assign promotions and transfers to other managers or supervisors.
+- The employee promotions and transfers should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-12,"As an HR manager, I want to be able to manage employee terminations, so that I can ensure that employees are being terminated in accordance with company policies and procedures."," The HR manager should be able to create and manage employee terminations.
+- The HR manager should be able to assign terminations to other managers or supervisors.
+- The employee terminations should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-13,"As an HR manager, I want to be able to manage employee grievances and complaints, so that I can ensure that employees are being treated fairly and that their concerns are being addressed."," The HR manager should be able to create and manage employee grievances and complaints.
+- The HR manager should be able to assign grievances and complaints to other managers or supervisors.
+- The employee grievances and complaints should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-14,"As an HR manager, I want to be able to manage employee benefits enrollment, so that I can ensure that employees are enrolled in the appropriate benefits programs."," The HR manager should be able to manage employee benefits enrollment.
+- The HR manager should be able to add or remove employee benefits enrollment as needed.
+- The employee benefits enrollment should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-15,"As an HR manager, I want to be able to manage employee time off requests, so that I can ensure that employees are taking time off in accordance with company policies and procedures."," The HR manager should be able to manage employee time off requests.
+- The HR manager should be able to approve or deny time off requests as needed.
+- The employee time off requests should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-16,"As an HR manager, I want to be able to manage employee work schedules, so that I can ensure that employees are working the appropriate hours and shifts."," The HR manager should be able to manage employee work schedules.
+- The HR manager should be able to assign work schedules to other managers or supervisors.
+- The employee work schedules should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-17,"As an HR manager, I want to be able to manage employee job postings and applications, so that I can ensure that the company is attracting and hiring qualified candidates."," The HR manager should be able to create and manage job postings.
+- The HR manager should be able to view and manage job applications.
+- The job postings and applications should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-18,"As an HR manager, I want to be able to manage employee onboarding and orientation, so that new employees are properly introduced to the company and its policies and procedures."," The HR manager should be able to manage employee onboarding and orientation.
+- The HR manager should be able to assign onboarding and orientation tasks to other managers or supervisors.
+- The employee onboarding and orientation should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-19,"As an HR manager, I want to be able to manage employee performance improvement plans, so that employees who are not meeting performance expectations can receive the necessary support and guidance."," The HR manager should be able to create and manage employee performance improvement plans.
+- The HR manager should be able to assign performance improvement plans to other managers or supervisors.
+- The employee performance improvement plans should be accurate and up-to-date.",R_01,Human Resource,
+vmOiEQ-Mod-1-US-20,"As an HR manager, I want to be able to manage employee exit interviews, so that the company can gather feedback and insights from departing employees."," The HR manager should be able to manage employee exit interviews.
+- The HR manager should be able to assign exit interviews to other managers or supervisors.
+- The employee exit interviews should be accurate and up-to-date.",R_01,Human Resource,
+3BbjjC-Mod-1-US-1,"As a manager, I want to be able to create job postings for open positions so that I can attract qualified candidates."," The job posting should include The job title, description, required qualifications, and salary range.
+- The job posting should be visible to all employees and external candidates.
+- The job posting should be easily shareable on social media platforms.",R_01,Talent Management,
+3BbjjC-Mod-1-US-2,"As a recruiter, I want to be able to search for candidates based on their skills and experience so that I can find the best fit for open positions."," The search function should allow me to filter candidates by skills, experience, education, and location.
+- The search results should display relevant candidate information such as their resume, work history, and contact information.
+- The search function should be user-friendly and easy to navigate.",R_01,Talent Management,
+3BbjjC-Mod-1-US-3,"As an employee, I want to be able to set career goals and track my progress towards achieving them so that I can advance in my career."," The career goals should be specific, measurable, achievable, relevant, and time-bound.
+- The progress towards achieving The goals should be tracked and visible to The employee and their manager.
+- The employee should receive regular feedback and guidance on how to achieve their career goals.",R_01,Talent Management,
+3BbjjC-Mod-1-US-4,"As a manager, I want to be able to conduct performance reviews for my team members so that I can provide feedback and identify areas for improvement.","- The performance review should include a self-assessment, manager assessment, and peer assessment.
+- The performance review should be based on specific goals and objectives.
+- The performance review should be conducted regularly and documented in the employee's record.",R_01,Talent Management,
+3BbjjC-Mod-1-US-5,"As an employee, I want to be able to access training and development resources so that I can improve my skills and advance in my career.","- The training and development resources should be relevant to the employee's job and career goals.
+- The training and development resources should be accessible online or in-person.
+- The employee should receive support and guidance on how to apply the skills learned in the training and development resources.",R_01,Talent Management,
+3BbjjC-Mod-1-US-6,"As a manager, I want to be able to identify high-potential employees so that I can provide them with opportunities for growth and development."," The high-potential employees should be identified based on their performance, skills, and potential for advancement.
+- The high-potential employees should be provided with challenging assignments, mentoring, and training opportunities.
+- The high-potential employees should receive regular feedback and guidance on their career development.",R_01,Talent Management,
+3BbjjC-Mod-1-US-7,"As an employee, I want to be able to request feedback from my colleagues and manager so that I can improve my performance.","- The feedback request should be easy to initiate and track.
+- The feedback should be constructive, specific, and actionable.
+- The feedback should be provided in a timely manner and documented in the employee's record.",R_01,Talent Management,
+3BbjjC-Mod-1-US-8,"As a manager, I want to be able to track the progress of my team members towards their career goals so that I can provide support and guidance.","- The progress towards achieving career goals should be visible to the manager and the employee.
+- The progress should be tracked regularly and documented in the employee's record.
+- The manager should provide feedback and guidance on how to achieve the career goals.",R_01,Talent Management,
+3BbjjC-Mod-1-US-9,"As an employee, I want to be able to access job postings and apply for internal positions so that I can advance in my career."," The internal job postings should be visible to all employees.
+- The job postings should include The job title, description, required qualifications, and salary range.
+- The application process should be user-friendly and easy to navigate.",R_01,Talent Management,
+3BbjjC-Mod-1-US-10,"As a manager, I want to be able to identify skill gaps in my team members so that I can provide training and development opportunities.","- The skill gaps should be identified based on the employee's job requirements and career goals.
+- The skill gaps should be documented in the employee's record.
+- The manager should provide guidance and support on how to address the skill gaps.",R_01,Talent Management,
+3BbjjC-Mod-1-US-11,"As an employee, I want to be able to access a library of learning resources so that I can improve my skills and knowledge.","- The learning resources should be relevant to the employee's job and career goals.
+- The learning resources should be accessible online or in-person.
+- The employee should receive support and guidance on how to apply the skills learned in the learning resources.",R_01,Talent Management,
+3BbjjC-Mod-1-US-12,"As a manager, I want to be able to provide recognition and rewards to my team members so that I can motivate and retain them.","- The recognition and rewards should be based on specific achievements and behaviors.
+- The recognition and rewards should be visible to the employee and their colleagues.
+- The recognition and rewards should be aligned with the company's values and culture.",R_01,Talent Management,
+3BbjjC-Mod-1-US-13,"As an employee, I want to be able to access a mentorship program so that I can receive guidance and support from experienced colleagues."," The mentorship program should be accessible to all employees.
+- The mentorship program should match The employee with a mentor based on their career goals and interests.
+- The mentorship program should provide regular meetings and feedback.",R_01,Talent Management,
+3BbjjC-Mod-1-US-14,"As a manager, I want to be able to provide feedback and coaching to my team members so that I can improve their performance.","- The feedback and coaching should be based on specific goals and objectives.
+- The feedback and coaching should be provided regularly and documented in the employee's record.
+- The feedback and coaching should be constructive, specific, and actionable.",R_01,Talent Management,
+3BbjjC-Mod-1-US-15,"As an employee, I want to be able to access a career development plan so that I can advance in my career.","- The career development plan should be based on the employee's career goals and interests.
+- The career development plan should include specific steps and timelines.
+- The career development plan should be reviewed regularly and updated as needed.",R_01,Talent Management,
+3BbjjC-Mod-1-US-16,"As a manager, I want to be able to provide opportunities for cross-functional collaboration so that my team members can learn from each other and improve their skills.","- The cross-functional collaboration opportunities should be based on specific projects and initiatives.
+- The cross-functional collaboration opportunities should be accessible to all team members.
+- The cross-functional collaboration opportunities should be documented in the employee's record.",R_01,Talent Management,
+3BbjjC-Mod-1-US-17,"As an employee, I want to be able to access a performance dashboard so that I can track my progress towards achieving my goals.","- The performance dashboard should display the employee's goals, progress, and feedback.
+- The performance dashboard should be accessible online or in-person.
+- The performance dashboard should be user-friendly and easy to navigate.",R_01,Talent Management,
+3BbjjC-Mod-1-US-18,"As a manager, I want to be able to provide opportunities for job shadowing and mentoring so that my team members can learn from experienced colleagues.","- The job shadowing and mentoring opportunities should be based on the employee's career goals and interests.
+- The job shadowing and mentoring opportunities should be accessible to all team members.
+- The job shadowing and mentoring opportunities should be documented in the employee's record.",R_01,Talent Management,
+3BbjjC-Mod-1-US-19,"As an employee, I want to be able to access a knowledge base so that I can find answers to common questions and issues."," The knowledge base should be accessible online or in-person.
+- The knowledge base should be searchable and user-friendly.
+- The knowledge base should be regularly updated and maintained.",R_01,Talent Management,
+3BbjjC-Mod-1-US-20,"As a manager, I want to be able to provide opportunities for professional development so that my team members can improve their skills and knowledge.","- The professional development opportunities should be based on the employee's career goals and interests.
+- The professional development opportunities should be accessible to all team members.
+- The professional development opportunities should be documented in the employee's record.",R_01,Talent Management,
+3BbjjC-Mod-2-US-1,"As a manager, I want to be able to view the attendance records of my employees so that I can monitor their attendance and take necessary actions.","- The system should display the attendance records of all employees in a clear and concise manner.
+- The attendance records should include details such as the date, time, and duration of the employee's attendance.
+- The system should also highlight any instances of late arrival, early departure, or absence.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-2,"As an employee, I want to be able to request time off from work so that I can attend to personal matters."," The system should allow employees to submit time-off requests through a user-friendly interface.
+- The time-off request should include details such as The reason for The request, The duration of The absence, and any relevant supporting documents.
+- The system should notify The manager of The time-off request and allow them to approve or reject The request.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-3,"As a manager, I want to be able to create and assign work schedules for my employees so that I can ensure adequate coverage and productivity."," The system should allow managers to create work schedules for individual employees or groups of employees.
+- The work schedule should include details such as The date, time, and location of The work shift.
+- The system should notify employees of their assigned work schedule and allow them to request changes if necessary.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-4,"As an employee, I want to be able to view my work schedule for the upcoming week so that I can plan my personal activities accordingly."," The system should display The work schedule of each employee in a clear and concise manner.
+- The work schedule should include details such as The date, time, and location of The work shift.
+- The system should notify employees of any changes to their work schedule in a timely manner.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-5,"As a manager, I want to be able to track the performance of my employees so that I can provide feedback and coaching as needed."," The system should allow managers to view The performance metrics of individual employees or groups of employees.
+- The performance metrics should include details such as attendance, productivity, and quality of work.
+- The system should provide actionable insights and recommendations based on The performance metrics.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-6,"As an employee, I want to be able to view my performance metrics and feedback from my manager so that I can improve my performance."," The system should display The performance metrics and feedback of each employee in a clear and concise manner.
+- The performance metrics should include details such as attendance, productivity, and quality of work.
+- The feedback should be constructive and actionable, with specific recommendations for improvement.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-7,"As a manager, I want to be able to create and manage employee training programs so that I can improve their skills and knowledge."," The system should allow managers to create and assign training programs for individual employees or groups of employees.
+- The training program should include details such as The topic, duration, and format of The training.
+- The system should track The progress of each employee in The training program and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-8,"As an employee, I want to be able to access training materials and resources so that I can improve my skills and knowledge."," The system should provide access to a variety of training materials and resources, such as videos, articles, and quizzes.
+- The training materials should be relevant and up-to-date, with clear explanations and examples.
+- The system should track The progress of each employee in The training program and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-9,"As a manager, I want to be able to create and manage employee development plans so that I can help them achieve their career goals.","- The system should allow managers to create and assign development plans for individual employees or groups of employees.
+- The development plan should include details such as the employee's career goals, strengths, and areas for improvement.
+- The system should track the progress of each employee in the development plan and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-10,"As an employee, I want to be able to access my development plan and track my progress towards my career goals.","- The system should display the employee's development plan in a clear and concise manner.
+- The development plan should include details such as the employee's career goals, strengths, and areas for improvement.
+- The system should track the progress of the employee towards their career goals and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-11,"As a manager, I want to be able to create and manage employee performance improvement plans so that I can help them overcome performance issues.","- The system should allow managers to create and assign performance improvement plans for individual employees or groups of employees.
+- The performance improvement plan should include details such as the employee's performance issues, goals, and action steps.
+- The system should track the progress of each employee in the performance improvement plan and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-12,"As an employee, I want to be able to access my performance improvement plan and track my progress towards overcoming performance issues.","- The system should display the employee's performance improvement plan in a clear and concise manner.
+- The performance improvement plan should include details such as the employee's performance issues, goals, and action steps.
+- The system should track the progress of the employee towards overcoming performance issues and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-13,"As a manager, I want to be able to create and manage employee recognition programs so that I can reward and motivate high-performing employees."," The system should allow managers to create and assign recognition programs for individual employees or groups of employees.
+- The recognition program should include details such as The criteria for recognition, The rewards, and The frequency of recognition.
+- The system should track The performance of each employee and automatically identify high-performing employees for recognition.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-14,"As an employee, I want to be able to view the recognition programs and rewards available to me so that I can stay motivated and engaged."," The system should display The recognition programs and rewards available to each employee in a clear and concise manner.
+- The recognition programs should be relevant and meaningful, with clear criteria for recognition and rewards.
+- The system should notify employees of any recognition they receive and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-15,"As a manager, I want to be able to create and manage employee engagement surveys so that I can gather feedback and improve employee satisfaction."," The system should allow managers to create and assign engagement surveys for individual employees or groups of employees.
+- The engagement survey should include questions related to employee satisfaction, motivation, and engagement.
+- The system should analyze The survey results and provide actionable insights and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-16,"As an employee, I want to be able to participate in engagement surveys and provide feedback on my work experience."," The system should allow employees to participate in engagement surveys through a user-friendly interface.
+- The engagement survey should include questions related to employee satisfaction, motivation, and engagement.
+- The system should ensure The anonymity and confidentiality of employee responses.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-17,"As a manager, I want to be able to create and manage employee wellness programs so that I can promote employee health and well-being."," The system should allow managers to create and assign wellness programs for individual employees or groups of employees.
+- The wellness program should include activities related to physical, mental, and emotional health.
+- The system should track The participation of each employee in The wellness program and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-18,"As an employee, I want to be able to access wellness resources and participate in wellness programs so that I can improve my health and well-being."," The system should provide access to a variety of wellness resources and programs, such as fitness classes, meditation sessions, and mental health counseling.
+- The wellness resources and programs should be relevant and effective, with clear instructions and guidance.
+- The system should track The participation of each employee in The wellness program and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-19,"As a manager, I want to be able to create and manage employee benefits programs so that I can attract and retain top talent."," The system should allow managers to create and assign benefits programs for individual employees or groups of employees.
+- The benefits program should include details such as health insurance, retirement plans, and paid time off.
+- The system should track The participation of each employee in The benefits program and provide feedback and recommendations.",R_01,Workforce Management,
+3BbjjC-Mod-2-US-20,"As an employee, I want to be able to access my benefits information and enroll in benefits programs so that I can take advantage of the available benefits.","- The system should display the employee's benefits information in a clear and concise manner.
+- The benefits information should include details such as health insurance, retirement plans, and paid time off.
+- The system should allow employees to enroll in benefits programs through a user-friendly interface.",R_01,Workforce Management,
+qdq6lm-Mod-1-US-1,"As an employee, I want to be able to view my pay stubs online so that I can keep track of my earnings and deductions."," The payroll system should provide a secure online portal for employees to access their pay stubs.
+- The pay stubs should include information such as gross pay, net pay, taxes, and deductions.
+- The pay stubs should be available for viewing and downloading on a regular basis, such as bi-weekly or monthly.",R_02,Payroll,
+qdq6lm-Mod-1-US-2,"As a payroll administrator, I want to be able to easily calculate and process employee payroll so that I can ensure accurate and timely payments."," The payroll system should have a user-friendly interface for entering and calculating employee payroll.
+- The system should be able to handle various types of pay, such as hourly, salary, and overtime.
+- The system should be able to automatically calculate taxes and deductions based on employee information and company policies.",R_02,Payroll,
+qdq6lm-Mod-1-US-3,"As an employee, I want to be able to view my vacation and sick leave balances online so that I can plan my time off accordingly."," The payroll system should provide a secure online portal for employees to access their vacation and sick leave balances.
+- The balances should be updated in real-time to reflect any changes or accruals.
+- The system should also display any company policies or restrictions regarding time off.",R_02,Payroll,
+qdq6lm-Mod-1-US-4,"As a payroll administrator, I want to be able to generate and distribute W-2 forms to employees at the end of the year so that they can file their taxes.","- The payroll system should be able to generate accurate W-2 forms for each employee.
+- The forms should include information such as total earnings, taxes withheld, and other relevant details.
+- The forms should be distributed to employees in a timely manner, such as by January 31st of the following year.",R_02,Payroll,
+qdq6lm-Mod-1-US-5,"As an employee, I want to be able to set up direct deposit for my paychecks so that I can receive my earnings quickly and securely."," The payroll system should provide a secure online portal for employees to set up and manage direct deposit.
+- The system should be able to handle multiple bank accounts and payment methods.
+- The system should also provide confirmation and notification of successful direct deposit transactions.",R_02,Payroll,
+qdq6lm-Mod-1-US-6,"As a payroll administrator, I want to be able to track and manage employee benefits such as health insurance and retirement plans."," The payroll system should have a user-friendly interface for entering and managing employee benefit information.
+- The system should be able to handle various types of benefits and plans.
+- The system should also provide reporting and analysis tools for tracking benefit costs and usage.",R_02,Payroll,
+qdq6lm-Mod-1-US-7,"As an employee, I want to be able to view my year-to-date earnings and deductions online so that I can monitor my income and taxes."," The payroll system should provide a secure online portal for employees to access their year-to-date earnings and deductions.
+- The information should be updated in real-time to reflect any changes or adjustments.
+- The system should also display any relevant tax information or forms.",R_02,Payroll,
+qdq6lm-Mod-1-US-8,"As a payroll administrator, I want to be able to generate and distribute paychecks or direct deposit payments to employees on a regular basis."," The payroll system should be able to generate accurate paychecks or direct deposit payments for each employee.
+- The payments should be distributed on a regular basis, such as bi-weekly or monthly.
+- The system should also provide confirmation and notification of successful payments.",R_02,Payroll,
+qdq6lm-Mod-1-US-9,"As an employee, I want to be able to view and update my personal information such as address and tax withholding status."," The payroll system should provide a secure online portal for employees to view and update their personal information.
+- The system should be able to handle various types of personal information, such as contact details and tax withholding status.
+- The system should also provide confirmation and notification of successful updates.",R_02,Payroll,
+qdq6lm-Mod-1-US-10,"As a payroll administrator, I want to be able to generate and distribute pay stubs and other payroll-related documents to employees."," The payroll system should be able to generate accurate pay stubs and other payroll-related documents for each employee.
+- The documents should be distributed to employees in a timely manner, such as by The end of each pay period.
+- The system should also provide confirmation and notification of successful document distribution.",R_02,Payroll,
+qdq6lm-Mod-1-US-11,"As an employee, I want to be able to view my overtime hours and pay online so that I can ensure accurate compensation."," The payroll system should provide a secure online portal for employees to view their overtime hours and pay.
+- The information should be updated in real-time to reflect any changes or adjustments.
+- The system should also display any relevant company policies or restrictions regarding overtime.",R_02,Payroll,
+qdq6lm-Mod-1-US-12,"As a payroll administrator, I want to be able to generate and distribute pay statements to employees that include detailed information about their earnings and deductions."," The payroll system should be able to generate accurate pay statements for each employee.
+- The statements should include detailed information about earnings, taxes, and deductions.
+- The statements should be distributed to employees in a timely manner, such as by The end of each pay period.",R_02,Payroll,
+qdq6lm-Mod-1-US-13,"As an employee, I want to be able to view my pay history and track my earnings over time."," The payroll system should provide a secure online portal for employees to view their pay history.
+- The information should be updated in real-time to reflect any changes or adjustments.
+- The system should also provide reporting and analysis tools for tracking pay history and earnings trends.",R_02,Payroll,
+qdq6lm-Mod-1-US-14,"As a payroll administrator, I want to be able to generate and distribute annual reports and summaries of employee earnings and taxes."," The payroll system should be able to generate accurate annual reports and summaries of employee earnings and taxes.
+- The reports should include information such as total earnings, taxes withheld, and other relevant details.
+- The reports should be distributed to employees in a timely manner, such as by The end of each tax year.",R_02,Payroll,
+qdq6lm-Mod-1-US-15,"As an employee, I want to be able to view and manage my retirement plan contributions and investments."," The payroll system should provide a secure online portal for employees to view and manage their retirement plan contributions and investments.
+- The system should be able to handle various types of retirement plans and investment options.
+- The system should also provide reporting and analysis tools for tracking retirement plan contributions and investments.",R_02,Payroll,
+qdq6lm-Mod-1-US-16,"As a payroll administrator, I want to be able to generate and distribute reports and summaries of employee benefit costs and usage."," The payroll system should be able to generate accurate reports and summaries of employee benefit costs and usage.
+- The reports should include information such as total costs, usage rates, and other relevant details.
+- The reports should be distributed to relevant stakeholders in a timely manner.",R_02,Payroll,
+qdq6lm-Mod-1-US-17,"As an employee, I want to be able to view and manage my health insurance coverage and claims."," The payroll system should provide a secure online portal for employees to view and manage their health insurance coverage and claims.
+- The system should be able to handle various types of health insurance plans and claims.
+- The system should also provide reporting and analysis tools for tracking health insurance costs and usage.",R_02,Payroll,
+qdq6lm-Mod-1-US-18,"As a payroll administrator, I want to be able to generate and distribute reports and summaries of employee payroll costs and trends."," The payroll system should be able to generate accurate reports and summaries of employee payroll costs and trends.
+- The reports should include information such as total payroll costs, trends over time, and other relevant details.
+- The reports should be distributed to relevant stakeholders in a timely manner.",R_02,Payroll,
+qdq6lm-Mod-1-US-19,"As an employee, I want to be able to view and manage my tax withholding status and exemptions."," The payroll system should provide a secure online portal for employees to view and manage their tax withholding status and exemptions.
+- The system should be able to handle various types of tax withholding options and exemptions.
+- The system should also provide reporting and analysis tools for tracking tax withholding amounts and trends.",R_02,Payroll,
+qdq6lm-Mod-1-US-20,"As a payroll administrator, I want to be able to generate and distribute reports and summaries of employee payroll taxes and deductions."," The payroll system should be able to generate accurate reports and summaries of employee payroll taxes and deductions.
+- The reports should include information such as total taxes withheld, deductions taken, and other relevant details.
+- The reports should be distributed to relevant stakeholders in a timely manner.",R_02,Payroll,
+qdq6lm-Mod-2-US-1,"As a manager, I want to be able to view the overall performance of my team in HCM Analytics so that I can identify areas for improvement and make data-driven decisions."," The HCM Analytics dashboard should display key performance indicators (KPIs) such as employee turnover rate, average performance rating, and employee engagement score.
+- The dashboard should allow me to filter The data by team, department, or location.
+- The dashboard should provide visual representations of The data such as charts and graphs.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-2,"As an HR analyst, I want to be able to track the progress of employee training and development programs in HCM Analytics so that I can measure their effectiveness and make adjustments as needed."," The HCM Analytics dashboard should display The number of employees who have completed each training program.
+- The dashboard should show The average rating of each training program based on employee feedback.
+- The dashboard should allow me to filter The data by department, job title, or training program.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-3,"As a recruiter, I want to be able to track the time-to-hire for each job opening in HCM Analytics so that I can identify bottlenecks in the hiring process and improve efficiency."," The HCM Analytics dashboard should display The average time-to-hire for each job opening.
+- The dashboard should show The number of candidates who applied for each job opening and The number who were hired.
+- The dashboard should allow me to filter The data by job title, department, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-4,"As a manager, I want to be able to view the diversity and inclusion metrics for my team in HCM Analytics so that I can ensure that we are creating an inclusive workplace."," The HCM Analytics dashboard should display The diversity metrics such as gender, race, and ethnicity for my team.
+- The dashboard should show The percentage of employees who identify as a minority group.
+- The dashboard should allow me to compare The diversity metrics for my team to The company-wide metrics.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-5,"As an HR analyst, I want to be able to track the employee turnover rate in HCM Analytics so that I can identify trends and take action to reduce turnover."," The HCM Analytics dashboard should display The overall employee turnover rate for The company.
+- The dashboard should show The turnover rate for each department and job title.
+- The dashboard should allow me to filter The data by location, tenure, or reason for leaving.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-6,"As a manager, I want to be able to view the performance ratings for my team in HCM Analytics so that I can identify high-performing employees and provide feedback to those who need improvement."," The HCM Analytics dashboard should display The average performance rating for each employee.
+- The dashboard should show The distribution of performance ratings across The team.
+- The dashboard should allow me to filter The data by job title, department, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-7,"As an HR analyst, I want to be able to track the employee engagement score in HCM Analytics so that I can measure the overall satisfaction and motivation of employees."," The HCM Analytics dashboard should display The employee engagement score for The company.
+- The dashboard should show The engagement score for each department and job title.
+- The dashboard should allow me to filter The data by location, tenure, or demographic.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-8,"As a recruiter, I want to be able to track the source of hire for each candidate in HCM Analytics so that I can identify the most effective recruiting channels."," The HCM Analytics dashboard should display The percentage of hires from each recruiting channel such as job boards, employee referrals, and social media.
+- The dashboard should show The cost per hire for each recruiting channel.
+- The dashboard should allow me to filter The data by job title, department, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-9,"As a manager, I want to be able to view the compensation and benefits data for my team in HCM Analytics so that I can ensure that we are offering competitive packages."," The HCM Analytics dashboard should display The average salary and benefits package for each job title.
+- The dashboard should show The distribution of salaries and benefits across The team.
+- The dashboard should allow me to filter The data by location, tenure, or performance rating.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-10,"As an HR analyst, I want to be able to track the time and attendance data for employees in HCM Analytics so that I can ensure compliance with labor laws and policies."," The HCM Analytics dashboard should display The number of hours worked by each employee.
+- The dashboard should show The number of absences and tardiness incidents for each employee.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-11,"As a manager, I want to be able to view the succession planning data for my team in HCM Analytics so that I can identify potential successors for key positions."," The HCM Analytics dashboard should display The potential successors for each key position.
+- The dashboard should show The readiness level of each potential successor.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-12,"As an HR analyst, I want to be able to track the compliance training completion rates in HCM Analytics so that I can ensure that employees are meeting regulatory requirements."," The HCM Analytics dashboard should display The completion rates for each compliance training program.
+- The dashboard should show The number of employees who have completed each training program.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-13,"As a manager, I want to be able to view the employee performance improvement plans in HCM Analytics so that I can monitor progress and provide support."," The HCM Analytics dashboard should display The number of employees who are on a performance improvement plan.
+- The dashboard should show The goals and objectives of each performance improvement plan.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-14,"As an HR analyst, I want to be able to track the employee career development plans in HCM Analytics so that I can identify opportunities for growth and development."," The HCM Analytics dashboard should display The number of employees who have a career development plan.
+- The dashboard should show The goals and objectives of each career development plan.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-15,"As a manager, I want to be able to view the employee engagement survey results in HCM Analytics so that I can identify areas for improvement and take action."," The HCM Analytics dashboard should display The results of The employee engagement survey.
+- The dashboard should show The areas of strength and weakness based on The survey results.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-16,"As an HR analyst, I want to be able to track the employee turnover costs in HCM Analytics so that I can calculate the return on investment for retention initiatives."," The HCM Analytics dashboard should display The total cost of employee turnover for The company.
+- The dashboard should show The cost of turnover for each department and job title.
+- The dashboard should allow me to filter The data by location, tenure, or reason for leaving.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-17,"As a manager, I want to be able to view the employee recognition and rewards data in HCM Analytics so that I can ensure that we are recognizing and rewarding employees appropriately."," The HCM Analytics dashboard should display The number of employees who have received recognition or rewards.
+- The dashboard should show The type and frequency of recognition and rewards.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-18,"As an HR analyst, I want to be able to track the employee onboarding completion rates in HCM Analytics so that I can ensure that new hires are fully integrated into the company."," The HCM Analytics dashboard should display The completion rates for each onboarding task.
+- The dashboard should show The number of new hires who have completed each task.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-19,"As a manager, I want to be able to view the employee performance data over time in HCM Analytics so that I can identify trends and patterns."," The HCM Analytics dashboard should display The performance ratings for each employee over time.
+- The dashboard should show The changes in performance ratings over time.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-2-US-20,"As an HR analyst, I want to be able to track the employee benefits enrollment rates in HCM Analytics so that I can ensure that employees are taking advantage of the available benefits."," The HCM Analytics dashboard should display The enrollment rates for each benefit program.
+- The dashboard should show The number of employees who have enrolled in each program.
+- The dashboard should allow me to filter The data by department, job title, or location.",R_02,HCM Analytics,
+qdq6lm-Mod-3-US-1,"As a manager, I want to be able to view the employee directory so that I can easily find and access employee information."," The employee directory should display all employees in The organization.
+- The directory should allow for filtering and sorting by various criteria such as department, job title, and location.
+- The employee information displayed should include their name, job title, department, and contact information.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-2,"As an employee, I want to be able to view my personal information and make updates as needed."," The personal information page should display all relevant employee information such as name, contact information, job title, and department.
+- The employee should be able to update their personal information as needed.
+- any updates made by The employee should be reflected in The system and visible to relevant parties.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-3,"As a manager, I want to be able to view and manage employee time off requests."," The time off request page should display all pending and approved time off requests.
+- The manager should be able to approve or deny time off requests.
+- The system should automatically update employee schedules and time off balances based on approved requests.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-4,"As an employee, I want to be able to view my current and past pay stubs.","- The pay stub page should display all current and past pay stubs for the employee.
+- The pay stubs should include information such as gross pay, taxes, and deductions.
+- The pay stubs should be downloadable and printable for the employee's records.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-5,"As a recruiter, I want to be able to post job openings and manage applications."," The job posting page should allow for The creation and posting of job openings.
+- The system should automatically track and manage applications for each job opening.
+- The recruiter should be able to review and manage applications, including scheduling interviews and sending communication to applicants.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-6,"As an employee, I want to be able to view and enroll in available benefits."," The benefits page should display all available benefits for The employee.
+- The employee should be able to enroll in benefits and make changes during open enrollment periods.
+- The system should automatically update employee benefits and deductions based on enrollment choices.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-7,"As a manager, I want to be able to view and manage employee performance reviews."," The performance review page should display all upcoming and past performance reviews for employees.
+- The manager should be able to schedule and conduct performance reviews.
+- The system should automatically track and manage performance review results and feedback.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-8,"As an employee, I want to be able to view and request training and development opportunities."," The training and development page should display all available opportunities for The employee.
+- The employee should be able to request and enroll in training and development opportunities.
+- The system should automatically track and manage employee training and development progress.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-9,"As a manager, I want to be able to view and manage employee schedules.","- The schedule page should display all employee schedules for the manager's team.
+- The manager should be able to make changes to employee schedules as needed.
+- The system should automatically update employee schedules based on approved time off requests and other changes.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-10,"As an employee, I want to be able to view and manage my time and attendance."," The time and attendance page should display all relevant information such as work hours, overtime, and time off balances.
+- The employee should be able to request time off and submit time worked.
+- The system should automatically track and manage employee time and attendance records.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-11,"As a manager, I want to be able to view and manage employee benefits enrollment."," The benefits enrollment page should display all employee benefits enrollment information.
+- The manager should be able to make changes to employee benefits enrollment as needed.
+- The system should automatically update employee benefits and deductions based on enrollment choices.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-12,"As an employee, I want to be able to view and manage my performance goals."," The performance goals page should display all relevant information such as current goals and progress.
+- The employee should be able to update and track progress towards performance goals.
+- The system should automatically track and manage employee performance goals and progress.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-13,"As a manager, I want to be able to view and manage employee compensation."," The compensation page should display all relevant information such as salary, bonuses, and other compensation.
+- The manager should be able to make changes to employee compensation as needed.
+- The system should automatically update employee compensation based on changes made by The manager.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-14,"As an employee, I want to be able to view and manage my benefits enrollment."," The benefits enrollment page should display all relevant information such as current benefits enrollment and options.
+- The employee should be able to make changes to benefits enrollment during open enrollment periods.
+- The system should automatically update employee benefits and deductions based on enrollment choices.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-15,"As a manager, I want to be able to view and manage employee training and development progress."," The training and development page should display all relevant information such as current training and development progress.
+- The manager should be able to make changes to employee training and development plans as needed.
+- The system should automatically track and manage employee training and development progress.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-16,"As an employee, I want to be able to view and manage my performance reviews."," The performance review page should display all relevant information such as current and past performance reviews.
+- The employee should be able to provide feedback and comments on performance reviews.
+- The system should automatically track and manage employee performance review results and feedback.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-17,"As a manager, I want to be able to view and manage employee time off balances."," The time off page should display all relevant information such as current time off balances.
+- The manager should be able to make changes to employee time off balances as needed.
+- The system should automatically update employee time off balances based on approved time off requests and other changes.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-18,"As an employee, I want to be able to view and manage my schedule."," The schedule page should display all relevant information such as current schedule and upcoming shifts.
+- The employee should be able to request time off and make changes to their schedule as needed.
+- The system should automatically update employee schedules based on approved time off requests and other changes.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-19,"As a manager, I want to be able to view and manage employee job postings."," The job posting page should display all relevant information such as current job postings and applications.
+- The manager should be able to make changes to job postings and manage applications as needed.
+- The system should automatically track and manage job postings and applications.",R_02,Oracle HCM Now,
+qdq6lm-Mod-3-US-20,"As an employee, I want to be able to view and manage my personal development plan."," The personal development plan page should display all relevant information such as current development goals and progress.
+- The employee should be able to update and track progress towards personal development goals.
+- The system should automatically track and manage employee personal development goals and progress.",R_02,Oracle HCM Now,
+qdq6lm-Mod-4-US-1,"As a user, I want to be able to access my employee data from anywhere, anytime, and on any device, so that I can stay updated with my HR information."," The Move to Cloud HCM should provide a secure and reliable Cloud-based platform for accessing employee data.
+- The platform should be accessible from any device with an internet connection.
+- The platform should provide real-time updates for employee data, including personal information, job details, and performance metrics.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-2,"As a manager, I want to be able to track my team's performance and progress, so that I can provide timely feedback and support."," The Move to Cloud HCM should provide a dashboard for tracking team performance and progress.
+- The dashboard should display key metrics such as employee engagement, productivity, and turnover rates.
+- The dashboard should allow managers to drill down into individual employee data for more detailed insights.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-3,"As an HR administrator, I want to be able to manage employee benefits and compensation, so that I can ensure fair and competitive compensation packages."," The Move to Cloud HCM should provide a module for managing employee benefits and compensation.
+- The module should allow administrators to set up and manage benefit plans, including health insurance, retirement plans, and other perks.
+- The module should provide tools for analyzing compensation data and ensuring fair and competitive pay.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-4,"As an employee, I want to be able to request time off and track my vacation days, so that I can plan my work-life balance effectively."," The Move to Cloud HCM should provide a self-service module for requesting time off and tracking vacation days.
+- The module should allow employees to submit time-off requests and view their remaining vacation days.
+- The module should provide real-time updates on The status of time-off requests and approvals.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-5,"As a recruiter, I want to be able to manage the hiring process efficiently, so that I can attract and retain top talent."," The Move to Cloud HCM should provide a module for managing The hiring process, from job postings to candidate selection.
+- The module should allow recruiters to post job openings, screen resumes, and schedule interviews.
+- The module should provide tools for tracking candidate progress and communicating with hiring managers.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-6,"As an HR administrator, I want to be able to manage employee training and development, so that I can ensure a skilled and motivated workforce."," The Move to Cloud HCM should provide a module for managing employee training and development.
+- The module should allow administrators to set up and manage training programs, including online courses and in-person workshops.
+- The module should provide tools for tracking employee progress and assessing The effectiveness of training programs.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-7,"As an employee, I want to be able to access my pay stubs and tax information online, so that I can manage my finances effectively."," The Move to Cloud HCM should provide a self-service module for accessing pay stubs and tax information.
+- The module should allow employees to view and download their pay stubs and tax forms.
+- The module should provide real-time updates on tax withholdings and other deductions.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-8,"As a manager, I want to be able to conduct performance reviews and provide feedback to my team, so that I can improve employee engagement and productivity."," The Move to Cloud HCM should provide a module for conducting performance reviews and providing feedback.
+- The module should allow managers to set up and manage performance review cycles, including goal setting and progress tracking.
+- The module should provide tools for providing feedback and coaching to employees.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-9,"As an HR administrator, I want to be able to manage employee onboarding and offboarding, so that I can ensure a smooth transition for new and departing employees."," The Move to Cloud HCM should provide a module for managing employee onboarding and offboarding.
+- The module should allow administrators to set up and manage onboarding and offboarding workflows, including new hire paperwork and exit interviews.
+- The module should provide tools for tracking employee progress and ensuring compliance with company policies and regulations.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-10,"As an employee, I want to be able to access company news and updates, so that I can stay informed about company events and initiatives."," The Move to Cloud HCM should provide a module for accessing company news and updates.
+- The module should allow employees to view and comment on company news articles and announcements.
+- The module should provide real-time updates on company events and initiatives.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-11,"As a manager, I want to be able to schedule and manage employee shifts, so that I can ensure adequate staffing and coverage."," The Move to Cloud HCM should provide a module for scheduling and managing employee shifts.
+- The module should allow managers to create and edit shift schedules, assign employees to shifts, and track attendance.
+- The module should provide tools for managing shift swaps and time-off requests.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-12,"As an HR administrator, I want to be able to manage employee records and compliance, so that I can ensure accurate and up-to-date employee data."," The Move to Cloud HCM should provide a module for managing employee records and compliance.
+- The module should allow administrators to store and manage employee data, including personal information, job details, and performance metrics.
+- The module should provide tools for ensuring compliance with company policies and regulations.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-13,"As an employee, I want to be able to access my work schedule and task assignments, so that I can plan my workday effectively."," The Move to Cloud HCM should provide a self-service module for accessing work schedules and task assignments.
+- The module should allow employees to view and edit their work schedules, including shift times and task assignments.
+- The module should provide real-time updates on task progress and completion.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-14,"As a manager, I want to be able to track employee time and attendance, so that I can ensure accurate payroll processing."," The Move to Cloud HCM should provide a module for tracking employee time and attendance.
+- The module should allow managers to track employee clock-ins and clock-outs, as well as breaks and overtime.
+- The module should provide tools for generating accurate payroll reports and processing payroll.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-15,"As an HR administrator, I want to be able to manage employee performance and development plans, so that I can ensure a high-performing and engaged workforce."," The Move to Cloud HCM should provide a module for managing employee performance and development plans.
+- The module should allow administrators to set up and manage performance goals and development plans for employees.
+- The module should provide tools for tracking employee progress and providing feedback and coaching.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-16,"As an employee, I want to be able to access my work-related documents and files, so that I can stay organized and productive."," The Move to Cloud HCM should provide a self-service module for accessing work-related documents and files.
+- The module should allow employees to view and download documents such as contracts, policies, and training materials.
+- The module should provide real-time updates on document changes and updates.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-17,"As a manager, I want to be able to create and manage employee schedules, so that I can ensure adequate staffing and coverage."," The Move to Cloud HCM should provide a module for creating and managing employee schedules.
+- The module should allow managers to create and edit schedules, assign employees to shifts, and track attendance.
+- The module should provide tools for managing shift swaps and time-off requests.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-18,"As an HR administrator, I want to be able to manage employee leave requests and approvals, so that I can ensure adequate staffing and coverage."," The Move to Cloud HCM should provide a module for managing employee leave requests and approvals.
+- The module should allow administrators to set up and manage leave policies, including vacation, sick leave, and other types of leave.
+- The module should provide tools for tracking employee leave balances and processing leave requests.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-19,"As an employee, I want to be able to access my performance metrics and feedback, so that I can track my progress and improve my performance."," The Move to Cloud HCM should provide a self-service module for accessing performance metrics and feedback.
+- The module should allow employees to view and track their performance metrics, including goals, objectives, and feedback.
+- The module should provide real-time updates on performance progress and feedback.",R_02,The Move to Cloud HCM,
+qdq6lm-Mod-4-US-20,"As a manager, I want to be able to create and manage employee development plans, so that I can ensure a skilled and motivated workforce."," The Move to Cloud HCM should provide a module for creating and managing employee development plans.
+- The module should allow managers to set up and manage development plans for employees, including training, coaching, and mentoring.
+- The module should provide tools for tracking employee progress and assessing The effectiveness of development plans.",R_02,The Move to Cloud HCM,
+3XkW62-Mod-1-US-1,"As a user, I want to be able to migrate my employee data from E-Business Suite to Cloud HCM seamlessly."," The migration process should be automated and error-free.
+- all employee data including personal information, job details, and compensation should be migrated accurately.
+- The migrated data should be accessible and editable in Cloud HCM.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-2,"As a manager, I want to be able to view the performance metrics of my team members in Cloud HCM."," The performance metrics should include goals, achievements, and feedback.
+- The metrics should be displayed in an easy-to-understand format such as graphs or charts.
+- The metrics should be customizable to show data for a specific time period or team member.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-3,"As an HR administrator, I want to be able to manage employee benefits in Cloud HCM."," The benefits management module should include options for health insurance, retirement plans, and other benefits.
+- The module should allow for easy enrollment and management of benefits for individual employees.
+- The module should provide reports on benefits usage and costs.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-4,"As a recruiter, I want to be able to post job openings and manage applications in Cloud HCM."," The job posting module should allow for customization of job descriptions and requirements.
+- The module should provide options for posting jobs on external job boards and social media.
+- The application management module should allow for easy tracking and communication with applicants.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-5,"As an employee, I want to be able to view my pay stubs and tax information in Cloud HCM.","- The pay stubs should be accessible online and downloadable in PDF format.
+- The tax information should include W-2 forms and other relevant tax documents.
+- The information should be secure and only accessible to the employee and authorized personnel.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-6,"As a manager, I want to be able to approve time-off requests and manage employee schedules in Cloud HCM."," The time-off request module should allow for customization of time-off policies and rules.
+- The module should provide options for requesting time off and tracking approval status.
+- The scheduling module should allow for easy creation and management of employee schedules.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-7,"As an HR administrator, I want to be able to manage employee training and development in Cloud HCM."," The training module should include options for online courses, in-person training, and certifications.
+- The module should allow for easy tracking of employee progress and completion.
+- The module should provide reports on training effectiveness and costs.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-8,"As a manager, I want to be able to conduct performance reviews and provide feedback in Cloud HCM."," The performance review module should allow for customization of review templates and criteria.
+- The module should provide options for scheduling and conducting reviews.
+- The module should allow for easy communication of feedback and goal setting.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-9,"As an employee, I want to be able to request equipment and supplies in Cloud HCM."," The equipment and supplies request module should allow for customization of request forms and approval workflows.
+- The module should provide options for tracking request status and delivery.
+- The module should allow for easy communication with The IT and procurement departments.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-10,"As a manager, I want to be able to view the organizational structure and hierarchy in Cloud HCM."," The organizational chart should be customizable and reflect The current structure of The organization.
+- The chart should allow for easy navigation and search for specific employees or departments.
+- The chart should be accessible to authorized personnel only.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-11,"As an HR administrator, I want to be able to manage employee onboarding and offboarding in Cloud HCM."," The onboarding module should include options for new hire paperwork, orientation, and training.
+- The offboarding module should include options for exit interviews and offboarding paperwork.
+- The modules should allow for easy tracking of onboarding and offboarding status.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-12,"As a manager, I want to be able to view the attendance and time tracking data of my team members in Cloud HCM."," The attendance module should include options for tracking time in and out, breaks, and overtime.
+- The module should provide reports on attendance and time tracking data.
+- The module should allow for easy communication with employees regarding attendance issues.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-13,"As an employee, I want to be able to view and update my personal information in Cloud HCM."," The personal information module should include options for updating contact information, emergency contacts, and other personal details.
+- The module should allow for easy access and editing of personal information.
+- The information should be secure and only accessible to The employee and authorized personnel.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-14,"As a manager, I want to be able to view the skills and qualifications of my team members in Cloud HCM."," The skills and qualifications module should include options for tracking certifications, licenses, and other qualifications.
+- The module should provide reports on The skills and qualifications of individual employees and The team as a whole.
+- The module should allow for easy communication with employees regarding skills development.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-15,"As an HR administrator, I want to be able to manage employee payroll and benefits deductions in Cloud HCM."," The payroll module should include options for calculating and processing payroll for individual employees and The entire organization.
+- The benefits deductions module should allow for easy management of employee benefits deductions.
+- The modules should provide reports on payroll and benefits costs.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-16,"As a manager, I want to be able to view the performance metrics of my team members in comparison to industry benchmarks in Cloud HCM."," The performance metrics should include industry benchmarks for comparison.
+- The metrics should be displayed in an easy-to-understand format such as graphs or charts.
+- The metrics should be customizable to show data for a specific time period or team member.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-17,"As an employee, I want to be able to view and request changes to my work schedule in Cloud HCM."," The work schedule module should include options for requesting changes to The work schedule.
+- The module should provide options for viewing The work schedule for The upcoming weeks or months.
+- The module should allow for easy communication with The manager regarding work schedule changes.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-18,"As a manager, I want to be able to view the compensation and benefits data of my team members in Cloud HCM."," The compensation module should include options for viewing The salary, bonuses, and other compensation data of individual employees and The team as a whole.
+- The benefits module should include options for viewing The benefits enrollment status and costs of individual employees and The team as a whole.
+- The modules should provide reports on compensation and benefits costs.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-19,"As an HR administrator, I want to be able to manage employee grievances and complaints in Cloud HCM."," The grievances and complaints module should include options for reporting and tracking employee grievances and complaints.
+- The module should provide options for communication with The employee and The manager regarding The grievance or complaint.
+- The module should allow for easy tracking of The resolution status.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-1-US-20,"As a manager, I want to be able to view the training and development needs of my team members in Cloud HCM."," The training and development module should include options for tracking The training and development needs of individual employees and The team as a whole.
+- The module should provide reports on The training and development needs and costs.
+- The module should allow for easy communication with employees regarding training and development opportunities.",R_03,E-Business Suite to Cloud HCM,
+3XkW62-Mod-2-US-1,"As a user, I want to be able to migrate my employee data from Peoplesoft to Cloud HCM seamlessly so that I can have all my employee data in one place."," The migration process should be easy to follow and understand.
+- The employee data should be accurately transferred from Peoplesoft to Cloud HCM.
+- The migrated data should be accessible and editable in Cloud HCM.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-2,"As a user, I want to be able to manage employee benefits in Cloud HCM so that I can easily track and update employee benefits information."," The benefits management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of benefits.
+- The system should allow for The tracking of employee enrollment and changes to benefits.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-3,"As a user, I want to be able to manage employee time off requests in Cloud HCM so that I can easily approve or deny employee time off requests."," The time off management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of time off requests.
+- The system should allow for The tracking of employee time off balances and history.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-4,"As a user, I want to be able to manage employee performance reviews in Cloud HCM so that I can easily track and update employee performance information."," The performance review management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of performance reviews.
+- The system should allow for The tracking of employee performance history and goals.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-5,"As a user, I want to be able to manage employee training and development in Cloud HCM so that I can easily track and update employee training and development information."," The training and development management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of training and development programs.
+- The system should allow for The tracking of employee training and development history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-6,"As a user, I want to be able to manage employee payroll in Cloud HCM so that I can easily track and update employee payroll information."," The payroll management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of payroll information.
+- The system should allow for The tracking of employee payroll history and deductions.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-7,"As a user, I want to be able to manage employee onboarding in Cloud HCM so that I can easily track and update employee onboarding information."," The onboarding management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of onboarding programs.
+- The system should allow for The tracking of employee onboarding history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-8,"As a user, I want to be able to manage employee offboarding in Cloud HCM so that I can easily track and update employee offboarding information."," The offboarding management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of offboarding programs.
+- The system should allow for The tracking of employee offboarding history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-9,"As a user, I want to be able to manage employee data privacy in Cloud HCM so that I can ensure that employee data is secure and protected."," The data privacy management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of data privacy policies.
+- The system should allow for The tracking of employee data privacy history and compliance.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-10,"As a user, I want to be able to manage employee compensation in Cloud HCM so that I can easily track and update employee compensation information."," The compensation management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of compensation plans.
+- The system should allow for The tracking of employee compensation history and changes.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-11,"As a user, I want to be able to manage employee job postings in Cloud HCM so that I can easily create and manage job postings."," The job posting management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of job postings.
+- The system should allow for The tracking of job posting history and applicant information.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-12,"As a user, I want to be able to manage employee performance metrics in Cloud HCM so that I can easily track and update employee performance metrics."," The performance metrics management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of performance metrics.
+- The system should allow for The tracking of employee performance metrics history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-13,"As a user, I want to be able to manage employee succession planning in Cloud HCM so that I can easily track and update employee succession planning information."," The succession planning management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of succession planning programs.
+- The system should allow for The tracking of employee succession planning history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-14,"As a user, I want to be able to manage employee talent management in Cloud HCM so that I can easily track and update employee talent management information."," The talent management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of talent management programs.
+- The system should allow for The tracking of employee talent management history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-15,"As a user, I want to be able to manage employee time and attendance in Cloud HCM so that I can easily track and update employee time and attendance information."," The time and attendance management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of time and attendance programs.
+- The system should allow for The tracking of employee time and attendance history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-16,"As a user, I want to be able to manage employee workforce planning in Cloud HCM so that I can easily track and update employee workforce planning information."," The workforce planning management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of workforce planning programs.
+- The system should allow for The tracking of employee workforce planning history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-17,"As a user, I want to be able to manage employee compliance in Cloud HCM so that I can easily track and update employee compliance information."," The compliance management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of compliance programs.
+- The system should allow for The tracking of employee compliance history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-18,"As a user, I want to be able to manage employee engagement in Cloud HCM so that I can easily track and update employee engagement information."," The engagement management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of engagement programs.
+- The system should allow for The tracking of employee engagement history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-19,"As a user, I want to be able to manage employee diversity and inclusion in Cloud HCM so that I can easily track and update employee diversity and inclusion information."," The diversity and inclusion management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of diversity and inclusion programs.
+- The system should allow for The tracking of employee diversity and inclusion history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-2-US-20,"As a user, I want to be able to manage employee analytics in Cloud HCM so that I can easily track and analyze employee data."," The Analytics management feature should be easy to navigate and use.
+- The system should allow for The creation and management of different types of Analytics reports.
+- The system should allow for The tracking of employee Analytics history and progress.",R_03,Peoplesoft to Cloud HCM,
+3XkW62-Mod-3-US-1,"As a manager, I want to be able to view the performance metrics of my team members so that I can identify areas for improvement and provide feedback."," The performance metrics should include data on attendance, productivity, and quality of work.
+- The metrics should be displayed in an easy-to-read format, such as a graph or chart.
+- The manager should be able to filter The metrics by date range, team member, or specific metric.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-2,"As an employee, I want to be able to request time off and view my remaining vacation days so that I can plan my work schedule accordingly.","- The time off request feature should allow the employee to select the dates they wish to take off and provide a reason for the request.
+- The remaining vacation days should be displayed on the employee's dashboard or profile page.
+- The request should be sent to the employee's manager for approval.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-3,"As a recruiter, I want to be able to search for candidates based on specific criteria so that I can find the best fit for a job opening.","- The search feature should allow the recruiter to filter candidates by skills, experience, education, and other relevant criteria.
+- The search results should display the candidate's profile, resume, and any other relevant information.
+- The recruiter should be able to save and export the search results for future reference.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-4,"As an HR administrator, I want to be able to manage employee benefits and enrollments so that I can ensure compliance with company policies and regulations."," The benefits management feature should allow The administrator to add, edit, and delete benefit plans and options.
+- The enrollment feature should allow employees to select their preferred benefits and enroll in them.
+- The system should track employee enrollment status and provide reports on enrollment rates and trends.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-5,"As a manager, I want to be able to create and assign tasks to my team members so that I can delegate work and track progress."," The task creation feature should allow The manager to set a due date, priority level, and description for each task.
+- The task assignment feature should allow The manager to assign tasks to specific team members and track their progress.
+- The system should provide notifications and reminders for upcoming and overdue tasks.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-6,"As an employee, I want to be able to view my pay stubs and tax information so that I can keep track of my earnings and deductions.","- The pay stub feature should display the employee's gross pay, net pay, taxes, and deductions for each pay period.
+- The tax information feature should display the employee's W-2 form and other relevant tax documents.
+- The employee should be able to download and print their pay stubs and tax documents.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-7,"As a recruiter, I want to be able to schedule interviews with candidates and send them reminders so that I can streamline the hiring process."," The interview scheduling feature should allow The recruiter to select a date, time, and location for The interview.
+- The system should send an email or text message to The candidate with The interview details and a reminder.
+- The recruiter should be able to view and manage The interview schedule for all candidates.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-8,"As an HR administrator, I want to be able to manage employee records and track their employment history so that I can ensure compliance with legal and regulatory requirements."," The employee record management feature should allow The administrator to add, edit, and delete employee information such as personal details, job history, and performance evaluations.
+- The employment history tracking feature should allow The administrator to track employee start and end dates, job titles, and salary changes.
+- The system should provide reports on employee turnover, retention, and other relevant metrics.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-9,"As a manager, I want to be able to approve or reject time off requests from my team members so that I can manage staffing levels and ensure coverage."," The time off request approval feature should allow The manager to view The request details and approve or reject it.
+- The system should notify The employee of The decision and update their time off balance accordingly.
+- The manager should be able to view and manage all time off requests for their team members.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-10,"As an employee, I want to be able to view my performance evaluations and feedback from my manager so that I can improve my skills and performance.","- The performance evaluation feature should display the employee's evaluation scores, comments, and feedback from their manager.
+- The system should provide recommendations for improvement and development opportunities based on the evaluation results.
+- The employee should be able to view their past evaluations and track their progress over time.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-11,"As a recruiter, I want to be able to post job openings and manage applications from candidates so that I can attract and hire top talent."," The job posting feature should allow The recruiter to create and publish job descriptions and requirements.
+- The application management feature should allow The recruiter to view and manage candidate applications, including resumes, cover letters, and other relevant documents.
+- The system should provide notifications and reminders for new applications and upcoming deadlines.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-12,"As an HR administrator, I want to be able to manage employee training and development programs so that I can improve employee skills and performance."," The training management feature should allow The administrator to create and assign training courses and programs to employees.
+- The employee development feature should provide resources and tools for employees to improve their skills and knowledge.
+- The system should track employee progress and provide reports on training completion rates and effectiveness.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-13,"As a manager, I want to be able to view and manage my team's work schedules so that I can ensure coverage and manage workload."," The work schedule management feature should allow The manager to create and assign work schedules for their team members.
+- The system should provide notifications and reminders for upcoming shifts and schedule changes.
+- The manager should be able to view and manage The work schedules for all team members.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-14,"As an employee, I want to be able to view and manage my benefits and enrollments so that I can make informed decisions about my coverage.","- The benefits dashboard should display the employee's current benefits and enrollment status.
+- The enrollment feature should allow the employee to select and enroll in new benefits or make changes to their existing coverage.
+- The system should provide notifications and reminders for upcoming enrollment deadlines and changes.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-15,"As a recruiter, I want to be able to track and manage candidate referrals from employees so that I can leverage their networks and attract top talent."," The referral management feature should allow employees to refer candidates and provide their contact information and qualifications.
+- The recruiter should be able to view and manage The referral pipeline and track The status of each candidate.
+- The system should provide notifications and reminders for new referrals and upcoming deadlines.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-16,"As an HR administrator, I want to be able to manage employee onboarding and offboarding processes so that I can ensure compliance and a smooth transition."," The onboarding feature should provide new employees with a welcome package, orientation materials, and access to relevant systems and tools.
+- The offboarding feature should ensure that departing employees return company property, complete exit interviews, and have their access to systems and tools revoked.
+- The system should track onboarding and offboarding progress and provide reports on compliance and effectiveness.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-17,"As a manager, I want to be able to view and manage my team's performance goals and progress so that I can provide feedback and support.","- The performance goal management feature should allow the manager to create and assign performance goals to their team members.
+- The progress tracking feature should allow the manager to view and track their team's progress towards their goals.
+- The system should provide notifications and reminders for upcoming deadlines and goal updates.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-18,"As an employee, I want to be able to view and manage my personal information and preferences so that I can ensure accuracy and privacy."," The personal information management feature should allow The employee to update their contact information, emergency contacts, and other personal details.
+- The privacy settings feature should allow The employee to control who can view their personal information and preferences.
+- The system should ensure The security and confidentiality of employee data.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-19,"As a recruiter, I want to be able to conduct background checks and verify employment history for candidates so that I can ensure compliance and mitigate risk.","- The background check feature should allow the recruiter to request and review criminal history, credit history, and other relevant information for candidates.
+- The employment verification feature should allow the recruiter to verify the candidate's employment history and references.
+- The system should ensure compliance with legal and regulatory requirements for background checks and employment verification.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-3-US-20,"As an HR administrator, I want to be able to manage employee compensation and benefits packages so that I can attract and retain top talent."," The compensation management feature should allow The administrator to set and adjust employee salaries, bonuses, and other forms of compensation.
+- The benefits package management feature should allow The administrator to create and adjust employee benefits packages, including health insurance, retirement plans, and other perks.
+- The system should provide reports on employee compensation and benefits trends and benchmarks.",R_03,Cloud HCM Expansion,
+3XkW62-Mod-4-US-1,"As a recruiter, I want to be able to post job openings on the company's career page so that potential candidates can apply for the position.","- The job posting should include the job title, location, job description, and required qualifications.
+- The job posting should be visible on the company's career page.
+- The job posting should be easily searchable by potential candidates.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-2,"As a recruiter, I want to be able to track the status of each candidate's application so that I can efficiently manage the recruitment process.","- The system should provide a dashboard that displays the status of each candidate's application.
+- The dashboard should include information such as the candidate's name, application date, and current status (e.g. under review, interview scheduled, rejected).
+- The dashboard should allow recruiters to filter and sort candidates based on various criteria (e.g. application date, job title, status).",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-3,"As a recruiter, I want to be able to schedule interviews with candidates directly through the system so that I can streamline the recruitment process.","- The system should allow recruiters to view the candidate's availability and schedule interviews accordingly.
+- The system should send automated email notifications to candidates with the interview details.
+- The system should allow recruiters to reschedule or cancel interviews if necessary.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-4,"As a recruiter, I want to be able to search for candidates based on specific criteria so that I can find the best fit for the job."," The system should allow recruiters to search for candidates based on various criteria such as job title, location, skills, and experience.
+- The search results should display relevant information about each candidate such as their resume, work history, and contact information.
+- The search results should be easily exportable to a spreadsheet or other format for further analysis.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-5,"As a recruiter, I want to be able to send automated email notifications to candidates at various stages of the recruitment process so that I can keep them informed and engaged.","- The system should allow recruiters to create email templates for various stages of the recruitment process (e.g. application received, interview scheduled, offer extended).
+- The system should automatically send these emails to candidates based on their status in the recruitment process.
+- The emails should be customizable and include relevant information such as the job title, interview date, and next steps.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-6,"As a recruiter, I want to be able to collaborate with hiring managers and other team members on the recruitment process so that we can make informed hiring decisions."," The system should allow recruiters to share candidate information and notes with hiring managers and other team members.
+- The system should provide a centralized location for all recruitment-related information and communication.
+- The system should allow team members to leave comments and feedback on candidates.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-7,"As a recruiter, I want to be able to track the source of each candidate's application so that I can evaluate the effectiveness of different recruitment channels.","- The system should allow recruiters to track the source of each candidate's application (e.g. job board, employee referral, social media).
+- The system should provide analytics and reports on the effectiveness of each recruitment channel.
+- The system should allow recruiters to adjust their recruitment strategy based on the data.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-8,"As a recruiter, I want to be able to create and manage job requisitions so that I can efficiently manage the recruitment process."," The system should allow recruiters to create job requisitions with details such as job title, location, and required qualifications.
+- The system should allow recruiters to assign job requisitions to specific hiring managers or teams.
+- The system should provide a dashboard that displays all open job requisitions and their status.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-9,"As a recruiter, I want to be able to screen candidates efficiently so that I can identify the most qualified candidates for the job."," The system should allow recruiters to create screening questions and assessments for each job.
+- The system should automatically screen candidates based on their responses to The screening questions.
+- The system should provide a dashboard that displays The results of The screening process.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-10,"As a recruiter, I want to be able to create and manage offer letters so that I can efficiently extend job offers to candidates."," The system should allow recruiters to create offer letters with details such as job title, salary, and start date.
+- The system should allow recruiters to customize offer letters for each candidate.
+- The system should provide a dashboard that displays all open offer letters and their status.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-11,"As a recruiter, I want to be able to track the progress of each candidate through the recruitment process so that I can ensure a smooth and efficient process.","- The system should provide a visual representation of the recruitment process with each stage clearly defined.
+- The system should allow recruiters to move candidates through the process as they progress (e.g. from application received to interview scheduled).
+- The system should provide a dashboard that displays the status of each candidate in the recruitment process.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-12,"As a recruiter, I want to be able to create and manage job postings on external job boards so that I can attract a wider pool of candidates."," The system should allow recruiters to create job postings with details such as job title, location, and required qualifications.
+- The system should allow recruiters to post job openings on external job boards such as Indeed and Glassdoor.
+- The system should provide a dashboard that displays all open job postings and their status on external job boards.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-13,"As a recruiter, I want to be able to track the time-to-hire for each candidate so that I can identify areas for improvement in the recruitment process."," The system should automatically track The time-to-hire for each candidate from application received to offer accepted.
+- The system should provide Analytics and reports on The average time-to-hire for each job and The overall recruitment process.
+- The system should allow recruiters to adjust their recruitment strategy based on The data.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-14,"As a recruiter, I want to be able to create and manage candidate profiles so that I can efficiently manage candidate information."," The system should allow recruiters to create candidate profiles with details such as resume, work history, and contact information.
+- The system should allow recruiters to attach documents such as cover letters and reference letters to candidate profiles.
+- The system should provide a dashboard that displays all candidate profiles and their status in The recruitment process.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-15,"As a recruiter, I want to be able to create and manage job offers so that I can efficiently extend job offers to candidates."," The system should allow recruiters to create job offers with details such as job title, salary, and start date.
+- The system should allow recruiters to customize job offers for each candidate.
+- The system should provide a dashboard that displays all open job offers and their status.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-16,"As a recruiter, I want to be able to track the diversity of the candidate pool so that I can ensure a diverse and inclusive recruitment process."," The system should allow recruiters to track The diversity of The candidate pool based on various criteria such as gender, race, and ethnicity.
+- The system should provide Analytics and reports on The diversity of The candidate pool for each job and The overall recruitment process.
+- The system should allow recruiters to adjust their recruitment strategy based on The data.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-17,"As a recruiter, I want to be able to create and manage candidate assessments so that I can evaluate the skills and qualifications of each candidate.","- The system should allow recruiters to create assessments for each job with questions and tasks that evaluate the candidate's skills and qualifications.
+- The system should automatically score the assessments and provide a ranking of the candidates based on their scores.
+- The system should provide a dashboard that displays the results of the assessments.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-18,"As a recruiter, I want to be able to create and manage candidate pipelines so that I can efficiently manage the recruitment process."," The system should allow recruiters to create candidate pipelines with stages such as application received, interview scheduled, and offer extended.
+- The system should allow recruiters to Move candidates through The pipeline as they progress through The recruitment process.
+- The system should provide a dashboard that displays The status of each candidate in The pipeline.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-19,"As a recruiter, I want to be able to create and manage job descriptions so that I can accurately describe the job and attract the right candidates."," The system should allow recruiters to create job descriptions with details such as job title, location, and required qualifications.
+- The job descriptions should accurately reflect The responsibilities and requirements of The job.
+- The job descriptions should be easily searchable by potential candidates.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-4-US-20,"As a recruiter, I want to be able to create and manage candidate feedback so that I can provide constructive feedback to candidates and improve the recruitment process.","- The system should allow recruiters to leave feedback on each candidate's profile.
+- The feedback should be constructive and provide specific areas for improvement.
+- The system should provide a dashboard that displays all candidate feedback and allow recruiters to filter and sort the feedback based on various criteria.",R_02,Taleo to Oracle Recruiting,
+3XkW62-Mod-5-US-1,"As a user, I want to be able to access my personal information and update it as needed so that my HR and finance records are accurate and up-to-date."," The user should be able to access their personal information through a secure login.
+- The personal information should include basic details such as name, address, and contact information.
+- The user should be able to update their personal information as needed, with changes reflected in both HR and finance records.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-2,"As a user, I want to be able to view my pay stubs and other financial documents online so that I can easily access and review my financial information."," The user should be able to access their pay stubs and other financial documents through a secure login.
+- The financial documents should be organized and easy to navigate.
+- The user should be able to download and print their financial documents as needed.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-3,"As a user, I want to be able to request time off and track my vacation and sick days so that I can manage my time off effectively."," The user should be able to request time off through a secure login.
+- The user should be able to view their remaining vacation and sick days.
+- The user should be able to track The status of their time off requests.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-4,"As a manager, I want to be able to approve or deny time off requests from my team members so that I can manage staffing and ensure coverage.","- The manager should be able to view time off requests from their team members through a secure login.
+- The manager should be able to approve or deny time off requests.
+- The manager should be able to view the team's vacation and sick day balances.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-5,"As a user, I want to be able to view my benefits information and enroll in benefits programs so that I can make informed decisions about my coverage."," The user should be able to access their benefits information through a secure login.
+- The benefits information should include details about available programs and coverage options.
+- The user should be able to enroll in benefits programs and make changes to their coverage as needed.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-6,"As a manager, I want to be able to view my team's benefits information and make changes to their coverage as needed so that I can ensure that my team has appropriate coverage.","- The manager should be able to view their team's benefits information through a secure login.
+- The manager should be able to make changes to their team's coverage as needed.
+- The manager should be able to view reports on benefits enrollment and usage.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-7,"As a user, I want to be able to view my performance reviews and feedback so that I can understand my strengths and areas for improvement."," The user should be able to access their performance reviews and feedback through a secure login.
+- The performance reviews should include feedback from managers and colleagues.
+- The user should be able to view their performance history and track their progress over time.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-8,"As a manager, I want to be able to conduct performance reviews for my team members and provide feedback so that I can help them improve and grow."," The manager should be able to conduct performance reviews for their team members through a secure login.
+- The performance reviews should include feedback on strengths and areas for improvement.
+- The manager should be able to set goals and track progress over time.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-9,"As a user, I want to be able to view job postings and apply for internal job opportunities so that I can advance my career within the company."," The user should be able to view job postings through a secure login.
+- The job postings should include details about The position and requirements.
+- The user should be able to apply for internal job opportunities and track The status of their application.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-10,"As a manager, I want to be able to post job openings and review applications from internal candidates so that I can fill open positions with qualified candidates."," The manager should be able to post job openings through a secure login.
+- The job postings should include details about The position and requirements.
+- The manager should be able to review applications from internal candidates and schedule interviews as needed.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-11,"As a user, I want to be able to view my training and development opportunities so that I can improve my skills and advance my career."," The user should be able to access their training and development opportunities through a secure login.
+- The training and development opportunities should include details about The program and requirements.
+- The user should be able to enroll in training and development programs and track their progress.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-12,"As a manager, I want to be able to view my team's training and development opportunities and track their progress so that I can ensure that my team has the skills they need to succeed.","- The manager should be able to view their team's training and development opportunities through a secure login.
+- The manager should be able to track their team's progress in training and development programs.
+- The manager should be able to view reports on training and development usage and effectiveness.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-13,"As a user, I want to be able to view my work schedule and request changes as needed so that I can manage my work-life balance."," The user should be able to access their work schedule through a secure login.
+- The work schedule should include details about shifts and hours.
+- The user should be able to request changes to their work schedule and track The status of their requests.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-14,"As a manager, I want to be able to create and manage work schedules for my team members so that I can ensure appropriate coverage and manage staffing."," The manager should be able to create and manage work schedules for their team members through a secure login.
+- The work schedules should include details about shifts and hours.
+- The manager should be able to view reports on staffing and scheduling.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-15,"As a user, I want to be able to view my tax information and make changes as needed so that my tax records are accurate and up-to-date."," The user should be able to access their tax information through a secure login.
+- The tax information should include details about withholding and deductions.
+- The user should be able to make changes to their tax information as needed.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-16,"As a manager, I want to be able to view my team's tax information and make changes as needed so that their tax records are accurate and up-to-date.","- The manager should be able to view their team's tax information through a secure login.
+- The tax information should include details about withholding and deductions.
+- The manager should be able to make changes to their team's tax information as needed.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-17,"As a user, I want to be able to view my retirement savings information and make changes as needed so that I can plan for my future."," The user should be able to access their retirement savings information through a secure login.
+- The retirement savings information should include details about contributions and investment options.
+- The user should be able to make changes to their retirement savings information as needed.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-18,"As a manager, I want to be able to view my team's retirement savings information and make changes as needed so that they can plan for their future.","- The manager should be able to view their team's retirement savings information through a secure login.
+- The retirement savings information should include details about contributions and investment options.
+- The manager should be able to make changes to their team's retirement savings information as needed.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-19,"As a user, I want to be able to view my expense reports and submit new expenses for reimbursement so that I can manage my expenses effectively."," The user should be able to access their expense reports through a secure login.
+- The expense reports should include details about expenses and reimbursement amounts.
+- The user should be able to submit new expenses for reimbursement and track The status of their requests.",R_03,One Cloud for HR and Finance,
+3XkW62-Mod-5-US-20,"As a manager, I want to be able to review and approve expense reports from my team members so that I can manage expenses and ensure compliance with company policies."," The manager should be able to review and approve expense reports from their team members through a secure login.
+- The expense reports should include details about expenses and reimbursement amounts.
+- The manager should be able to view reports on expenses and reimbursement usage.",R_03,One Cloud for HR and Finance,
+nxTQ3x-Mod-1-US-1,"As a user, I want to be able to generate customized reports for HR and Finance data so that I can analyze and make informed decisions based on the data."," The system should provide a variety of report templates for HR and finance data.
+- The user should be able to select The data fields and filters for The report.
+- The user should be able to customize The report layout and format.
+- The system should generate The report in a timely manner and provide options for exporting The report in various formats such as PDF or Excel.
+- The report should accurately reflect The selected data fields and filters.",R_03,One Cloud for HR and Finance,
+GsavhI-Mod-1-US-1,"As a user, I want to be able to seamlessly migrate my data from E-Business Suite to Cloud HCM so that I can continue to access and manage my HR data without any disruptions."," The migration process should be easy to initiate and complete.
+- The migration should include all relevant HR data such as employee information, job roles, compensation details, and performance evaluations.
+- The migrated data should be accurate and complete, with no loss of information or data corruption.
+- The migrated data should be accessible and editable in Cloud HCM without any issues.
+- The migration process should not disrupt any ongoing HR processes or workflows.",R_04,E-Business Suite to Cloud HCM,
+d8Gdly-Mod-1-US-1,"As a user, I want to be able to migrate my employee data from E-Business Suite to Cloud HCM seamlessly so that I can have a unified view of my organization's workforce.","- The migration process should be able to transfer all employee data including personal information, job details, compensation, and benefits.
+- The migrated data should be accurate and complete without any loss of information.
+- The migration process should be secure and comply with all data privacy regulations.
+- The migrated data should be easily accessible and searchable in Cloud HCM.
+- The migration process should be efficient and not cause any disruption to the organization's daily operations.",R_04,E-Business Suite to Cloud HCM,
+NVmXPU-Mod-1-US-1,"As a user, I want to be able to migrate my employee data from E-Business Suite to Cloud HCM seamlessly so that I can have a unified view of my organization's workforce.","- The migration process should be able to transfer all employee data including personal information, job details, compensation, and benefits.
+- The migrated data should be accurate and complete without any loss of information.
+- The migration process should be secure and comply with all data privacy regulations.
+- The migrated data should be easily accessible and searchable in Cloud HCM.
+- The migration process should be efficient and not cause any disruption to the organization's daily operations.",R_04,E-Business Suite to Cloud HCM,
+xEWyBU-Mod-1-US-1,"As a user, I want to be able to seamlessly migrate my data from E-Business Suite to Cloud HCM so that I can continue to access and manage my HR data without any disruptions."," The migration process should be easy to initiate and complete.
+- The migration should include all relevant HR data such as employee information, job details, compensation, benefits, and performance data.
+- The migrated data should be accurate and complete, with no loss of information or data corruption.
+- The migrated data should be accessible and editable in Cloud HCM without any issues.
+- The migration process should not disrupt any ongoing HR processes or workflows.",R_04,E-Business Suite to Cloud HCM,
+TodYJm-Mod-1-US-1,"As a user, I want to be able to seamlessly migrate my data from E-Business Suite to Cloud HCM so that I can continue to access and manage my HR data without any disruptions."," The migration process should be easy to initiate and complete.
+- The migration should include all relevant HR data such as employee information, job details, compensation, benefits, and performance data.
+- The migrated data should be accurate and complete, with no loss of information or data corruption.
+- The migrated data should be accessible and editable in Cloud HCM without any issues.
+- The migration process should not disrupt any ongoing HR processes or workflows.",R_04,E-Business Suite to Cloud HCM,
+QR9kJG-Mod-1-US-1,"As a user, I want to be able to migrate my employee data from E-Business Suite to Cloud HCM seamlessly so that I can have a unified view of my organization's workforce."," The migration process should be able to transfer all employee data, including personal information, job details, compensation, and benefits.
+- The migrated data should be accurate and complete, with no loss of information or errors.
+- The migration process should be automated and require minimal manual intervention.
+- The migrated data should be easily accessible and searchable in Cloud HCM.
+- The migration process should be secure and comply with all data privacy regulations.",R_04,E-Business Suite to Cloud HCM,
+i7DQlp-Mod-1-US-1,"As a user, I want to be able to seamlessly migrate my data from E-Business Suite to Cloud HCM so that I can continue to access my HR data without any disruptions."," The migration process should be easy to initiate and complete.
+- The migration should include all relevant HR data such as employee information, payroll data, benefits information, and performance data.
+- The migrated data should be accurate and complete, with no data loss or corruption.
+- The migrated data should be accessible through The Cloud HCM platform, with all relevant features and functionalities available.
+- The migration process should not disrupt any ongoing HR processes or workflows.",R_04,E-Business Suite to Cloud HCM,
+QjzqBb-Mod-1-US-1,"As a user, I want to be able to migrate my employee data from E-Business Suite to Cloud HCM seamlessly so that I can have a unified view of my organization's workforce.","- The migration process should be able to transfer all employee data including personal information, job details, compensation, and benefits.
+- The migrated data should be accurate and complete without any loss of information.
+- The migration process should be secure and comply with all data privacy regulations.
+- The migrated data should be easily accessible and searchable in Cloud HCM.
+- The migration process should be efficient and not cause any disruption to the organization's daily operations.",R_04,E-Business Suite to Cloud HCM,
+obXLIs-Mod-1-US-1,"As a user, I want to be able to migrate my employee data from E-Business Suite to Cloud HCM seamlessly so that I can have a unified view of my organization's workforce.","- The migration process should be able to transfer all employee data including personal information, job details, compensation, and benefits.
+- The migrated data should be accurate and consistent with the original data in E-Business Suite.
+- The migration process should not cause any data loss or corruption.
+- The migrated data should be easily accessible and searchable in Cloud HCM.
+- The migration process should be completed within a reasonable timeframe and without causing any disruption to the organization's operations.",R_05,E-Business Suite to Cloud HCM,
+obXLIs-Mod-1-US-2,"As a user , migration data has to be sent to third party and alert needs to be sent","As a user , migration data has to be sent to third party and alert needs to be sent",R_05,E-Business Suite to Cloud HCM,
+3XkW62-Mod-5-US-21,"As a user, I want to be able to view my expense reports and edit old expenses for reimbursement so that I can manage my expenses effectively.",Edit and save,R_06,One Cloud for HR and Finance,
+us-mod0-axcbhy-2,Migrate microsoft 365 email server to latest version so that I can use the new features,Successful mail server upgrade,R_06,Platform,
+obXLIs-Mod-1-US-3,Third party integration interfaces to be modified to make it more secure,Successful third party integration,R_06,Platform,
+3XkW62-Mod-5-US-21,"As a user, I want to be able to view my expense reports and edit old expenses for reimbursement so that I can manage my expenses effectively.",Edit and save,R_06,One Cloud for HR and Finance,
+us-mod0-axcbhy-2,Migrate microsoft 365 email server to latest version so that I can use the new features,Successful mail server upgrade,R_06,Platform,
+obXLIs-Mod-1-US-3,Third party integration interfaces to be modified to make it more secure,Successful third party integration,R_06,Platform,
+obXLIs-Mod-1-US-2,"As a user , migration data has to be sent to third party and alert needs to be sent","As a user , migration data has to be sent to third party and alert needs to be sent",R_05,E-Business Suite to Cloud HCM,
+obXLIs-Mod-1-US-4,API gateway key needs to be modified since there is a change in the contract,api key is modified,R_06,Platform,
+obXLIs-Mod-1-US-5,Homepage and related page changes,Proper data to be loaded,R_05,E-Business Suite to Cloud HCM,
+us-mod0-axcbhy-3,The endpoint configurations of the application to be modified to accommodate new services,Succes,R_06,E-Business Suite to Cloud HCM,
+us-mod0-axcbhy-4,Configuration file to be modified with the proper permission,Success,R_06,E-Business Suite to Cloud HCM,
+us-mod0-axcbhy-5,The connection strings in the configuration files to be modified for the database,Succes,R_06,E-Business Suite to Cloud HCM,
+us-mod0-axcbhy-6,Third party api key wil be expired soon so it has to be modified in the server configuration.,Succes,R_06,E-Business Suite to Cloud HCM,
+1LM-Mod-7-US-1,"As an employee, I want to apply for leave through the HCM application so that I can take time off from work.","The employee should be able to select the type of leave (e.g., vacation, sick leave).
+The employee should be able to specify the start and end dates of the leave.
+The employee should receive a confirmation message upon successful submission of the leave request.",R_06,Leave anagement,

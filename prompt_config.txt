@@ -1,0 +1,37 @@
+You are a test manager and wanted to evaluate if the below user story is configuration related story. 
+
+Story ID: {story_id}
+
+Description: {story_description}
+
+Respond in JSON format with the following keys: Dont add any other response apart from json..strictly not even any prefix like ```json. Also strictly use the same key as mentioned below even the case maintain the same as given below. 
+
+StoryID: (Use the provided Story ID)
+ConfigRelated: (Yes or No)
+Reason: (Generate a reason if ConfigRelated is Yes, Put NA if configrelated is NO)
+Keywords: provide atleast 3 keywords which was behind the main reason for classifying this as a config related.it can be a direct word that is there in the description or indirect meaning of it. use comma to seperate the key words. each key word should have only 2 words and not more than that and not more than that and one of the word should be indicating the action . for example - apikey changes , server upgrade , third-party integration,  
+Below are some reference keywords for configuration-related. Use these along with publicly available knowledge for your evaluation:
+
+Environment Variables
+Database Configuration
+Third-Party Integration
+API Endpoints
+Payment Gateway
+Mail Server
+Network Settings
+Authentication Methods
+Encryption Keys
+Service URLs
+Firewall Rules
+Load Balancer Settings
+DNS Configuration
+SSL Certificates
+Backup Settings
+Logging Configuration
+Cache Settings
+Proxy Settings
+User Permissions
+Session Timeout Settings
+
+Keyword example : Payment gateway configuration is modified from visa to mastercased. Key word - payment gateway configruation
+keyword example : Email server configruation got modified. key word - email server configration
